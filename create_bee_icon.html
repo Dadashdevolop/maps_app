@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bee Icon Generator</title>
+</head>
+<body>
+    <canvas id="canvas" width="512" height="512" style="border: 1px solid #ccc;"></canvas>
+    <br>
+    <button onclick="downloadIcon()">Download Icon</button>
+    
+    <script>
+        const canvas = document.getElementById('canvas');
+        const ctx = canvas.getContext('2d');
+        
+        // Background circle
+        ctx.fillStyle = '#FFD700';
+        ctx.beginPath();
+        ctx.arc(256, 256, 240, 0, 2 * Math.PI);
+        ctx.fill();
+        
+        // Bee body (yellow)
+        ctx.fillStyle = '#FFD700';
+        ctx.beginPath();
+        ctx.ellipse(256, 280, 45, 80, 0, 0, 2 * Math.PI);
+        ctx.fill();
+        
+        // Bee head
+        ctx.beginPath();
+        ctx.arc(256, 200, 35, 0, 2 * Math.PI);
+        ctx.fill();
+        
+        // Black stripes
+        ctx.fillStyle = '#000000';
+        for (let i = 0; i < 5; i++) {
+            ctx.fillRect(220, 240 + (i * 20), 72, 12);
+        }
+        
+        // Eyes (blue glowing)
+        ctx.fillStyle = '#00BFFF';
+        ctx.beginPath();
+        ctx.arc(240, 190, 12, 0, 2 * Math.PI);
+        ctx.fill();
+        ctx.beginPath();
+        ctx.arc(272, 190, 12, 0, 2 * Math.PI);
+        ctx.fill();
+        
+        // White eye centers
+        ctx.fillStyle = '#FFFFFF';
+        ctx.beginPath();
+        ctx.arc(240, 190, 6, 0, 2 * Math.PI);
+        ctx.fill();
+        ctx.beginPath();
+        ctx.arc(272, 190, 6, 0, 2 * Math.PI);
+        ctx.fill();
+        
+        // Wings (transparent blue)
+        ctx.fillStyle = 'rgba(0, 191, 255, 0.7)';
+        ctx.beginPath();
+        ctx.ellipse(200, 220, 35, 25, 0, 0, 2 * Math.PI);
+        ctx.fill();
+        ctx.beginPath();
+        ctx.ellipse(312, 220, 35, 25, 0, 0, 2 * Math.PI);
+        ctx.fill();
+        
+        // Antennae
+        ctx.strokeStyle = '#000000';
+        ctx.lineWidth = 4;
+        ctx.beginPath();
+        ctx.moveTo(240, 170);
+        ctx.lineTo(230, 150);
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.moveTo(272, 170);
+        ctx.lineTo(282, 150);
+        ctx.stroke();
+        
+        // Antennae tips (blue glowing)
+        ctx.fillStyle = '#00BFFF';
+        ctx.beginPath();
+        ctx.arc(230, 150, 4, 0, 2 * Math.PI);
+        ctx.fill();
+        ctx.beginPath();
+        ctx.arc(282, 150, 4, 0, 2 * Math.PI);
+        ctx.fill();
+        
+        function downloadIcon() {
+            const link = document.createElement('a');
+            link.download = 'app_icon.png';
+            link.href = canvas.toDataURL();
+            link.click();
+        }
+    </script>
+</body>
+</html>
+

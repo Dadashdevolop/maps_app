@@ -1,0 +1,78 @@
+# Flutter/Dart
+**/build/
+.dart_tool/
+.packages
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+flutter_export_environment.sh
+
+# Generated files
+**/Generated.xcconfig
+**/Flutter.podspec
+**/ephemeral/
+**/gen/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/macos/Flutter/Flutter-Debug.xcconfig
+**/macos/Flutter/Flutter-Release.xcconfig
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+**/linux/flutter/**
+**/windows/flutter/**
+**/android/local.properties
+
+# Android/Gradle
+**/android/.gradle/
+**/android/captures/
+**/android/**/build/
+**/android/app/release/
+**/android/app/profile/
+**/android/app/app.iml
+**/android/*.iml
+*.iml
+.gradle/
+
+# Xcode
+**/ios/Runner.xcodeproj/project.xcworkspace/
+**/ios/Runner.xcworkspace/
+**/ios/Pods/
+**/ios/Podfile.lock
+**/macos/Pods/
+**/macos/Podfile.lock
+
+# VS Code / IntelliJ / Android Studio
+.vscode/
+.idea/
+*.ipr
+*.iws
+*.iml
+
+# Logs
+*.log
+
+# Secrets & Firebase
+**/google-services.json
+**/GoogleService-Info.plist
+firebase.json
+firestore.rules
+
+# ML data (large files)
+ml_backend/data/**
+*.joblib
+*.csv
+*.parquet
+*.feather
+*.h5
+
+# Assets caches
+**/assets/**/generated/
+
+# Coverage
+coverage/
+
+# Misc
+.svn/
+.DS_Store
+Thumbs.db
